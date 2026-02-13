@@ -1,0 +1,5 @@
+{
+  "name": "Account Book - Digital Ledger",
+  "description": "A simple, mobile-first digital ledger for shopkeepers to track credit (Baki) and payments (Joma), featuring automated calculations, reports, and an AI business assistant.",
+  "requestFramePermissions": []
+}
